@@ -1,0 +1,66 @@
+{
+  "asset\\fdata\\release\\data\\db\\0xbe48c6db.file": {
+    "old": "d0dd8cdab599f7b1b27cb80aa7b3edfb26c25a68e09ae704680bdc781565b3c4",
+    "new": "e1c04fdeb103e0c481d5abd2f00f4b932b9c9030757d83528ac4140743e87c95",
+    "old_size": 1657095528,
+    "size": 2141409576,
+    "patch": "01.at3",
+    "patch_hash": "b54326fee2d27b1a722dc5ec6c39cd4eb059c51d1c0427835e0776851cfc9a0d"
+  },
+  "asset\\fdata\\release\\data\\16\\0x9e309316.file": {
+    "old": "7f1830730b574625495acb1cdf225388604feec9443a425ce73ec803ef8ce55f",
+    "new": "fa33787e1803d7c5e99af825097c1470c91fd56dfe8512ba853350df1e0c60bb",
+    "old_size": 562002312,
+    "size": 562002312,
+    "patch": "02.at3",
+    "patch_hash": "08baa33e3ac2299ca3714446831682c58e1b2ed1b3deb72be76ba240fc642ba4"
+  },
+  "asset\\fdata\\release\\data\\c7\\0xf9731ac7.file": {
+    "old": "758901c14cd8755d83facac867a670671b49a10524d3b3789998efa2da0c84a1",
+    "new": "7773d5e23c5e737b8251c981b08f3bc460a2866ba77d6b766d6a4f4586bb3c9a",
+    "old_size": 63768888,
+    "size": 63768888,
+    "patch": "03.at3",
+    "patch_hash": "bf3e655177bf7140b3bb6857bbd879af13219d73df70f7c3d5b700f1d6a70778"
+  },
+  "asset\\archive\\data0.arc": {
+    "old": "9a57ea0a4c26fb857f6a8164c8b205fa1a0d9826d89ff26c5602cedddc2d656d",
+    "new": "c6284aaf8685ddf582475ed89a28ca987ce3bfc8d35443af8074c46b4990df3a",
+    "old_size": 43078912,
+    "size": 43079136,
+    "patch": "04.at3",
+    "patch_hash": "37702cc24a518b7747d23197461482767cf1792c77af9d9b44306c4fdc0a924b"
+  },
+  "asset\\fdata\\release\\0xb0e991b1.fdata": {
+    "old": "67cacbf8acad9e9c402433c81445978db0dffd0abdbf3a766f98a059b56fbac6",
+    "new": "6264d499406c50ac1b62b2848521e7e3442e059ddab3ebf86511208266eeca85",
+    "old_size": 324851203,
+    "size": 325593880,
+    "patch": "05.at3",
+    "patch_hash": "cd5fd7c2c315f9a7b908621a51c6cf38b98fd7e7d4ee5989bab06301df2904b7"
+  },
+  "asset\\fdata\\release\\root.rdb": {
+    "old": "438de3c59c7e7591b282285253f2cb6e3f5556355ac37d925df714eca50f94ca",
+    "new": "7fc5c883eaba5dcffa93203b85f4cfd7821487102419bb98c88194f73ce9769f",
+    "old_size": 12745444,
+    "size": 12745444,
+    "patch": "06.at3",
+    "patch_hash": "57a9e968574506e8c0ecdbb905c72bb0ed2506c3927ac0c1a89024a287ce8034"
+  },
+  "asset\\fdata\\release\\data\\0a\\0xd44aa40a.file": {
+    "old": "66414e808e7835ee6df1fb0ca5314acefe811b0398ae6b9c2069b9b069a39d4e",
+    "new": "5b6df546a676c0119860fe3f23bcab402b0056778bb220e997f5fe327f5a4029",
+    "old_size": 113894792,
+    "size": 218447688,
+    "patch": "07.at3",
+    "patch_hash": "462a75197b05884af948d4c803ab7c294021c8b4c4c0871248e55ff2f1a1252a"
+  },
+  "asset\\fdata\\release\\data\\29\\0xd623f729.file": {
+    "old": "c7e67637991d5b15a7590c2780a737a96c7956911d63fbca5b6e4c370809040b",
+    "new": "14b5e51e8566d9b2b53dd455ebf24ebacd9b27753cb3fbab3e939f31b9620f6c",
+    "old_size": 113684040,
+    "size": 165766344,
+    "patch": "08.at3",
+    "patch_hash": "3f70b7cfb707104b90aa31e4fa3a0e2dd69c7e4f5dcf6ab7244f375695efafae"
+  }
+}
